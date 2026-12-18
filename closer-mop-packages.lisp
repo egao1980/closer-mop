@@ -1,7 +1,7 @@
 (in-package :cl-user)
 
 (defpackage #:closer-mop
-  (:use #:common-lisp #+lispworks #:lispworks)
+  (:use #:common-lisp #+lispworks #:lispworks #+miser #:miser-mop)
   (:nicknames #:c2mop)
 
   #+(or allegro clozure lispworks mcl)
@@ -19,7 +19,7 @@
   #+(and lispworks (not (or lispworks4 lispworks5)))
   (:import-from #:hcl #:with-hash-table-locked)
 
-  #-(or clisp scl mezzano sicl)
+  #-(or clisp scl mezzano sicl miser)
   (:import-from
    #+abcl      #:ext
    #+allegro   #:excl
@@ -33,6 +33,7 @@
 
    #:classp)
 
+  #-miser
   (:import-from
    #+abcl      #:mop
    #+allegro   #:mop
