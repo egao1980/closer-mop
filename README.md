@@ -1,3 +1,14 @@
+> **egao1980 fork, kept only for cl-stack.** The stack's `closer-mop` package
+> (cl-stack-systems `imports/closer-mop`) is built from branch `cl-stack`:
+> codeberg.org/pcostanza/closer-mop `497c94b` plus Miser's own closer-mop port
+> (coalton-lang/miser `tests/bench/deps/closer-mop/miser.patch`, applied
+> unchanged, author Robert Smith). Nothing is offered upstream yet.
+> Version 1.0.0.1.
+>
+> When upstream has Miser support: point the import at upstream, publish,
+> bump the cl-stack pins, then archive this fork.
+> Tracking: egao1980/cl-stack-systems#159.
+
 # Closer to MOP
 Closer to MOP is a compatibility layer that rectifies many of the absent or incorrect CLOS MOP features across a broad range of Common Lisp implementations.
 
